@@ -65,7 +65,7 @@ const FeaturedProperties = ({ properties }) => {
                   index === 1 ? 'lg:translate-y-24' : '' // The Staggered Effect
                 }`}
               >
-                {/* Reference Numbering for Editorial feel */}
+                {/* Reference Numbering for Editorial fel */}
                 <div className="flex items-center gap-4 mb-6 opacity-30 group-hover:opacity-100 transition-opacity">
                     <span className="text-[10px] font-bold">0{index + 1}</span>
                     <div className="h-px w-8 bg-black" />
