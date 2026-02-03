@@ -22,7 +22,6 @@ const Header = () => {
   const navLinks = [
     { name: 'Portfolios', path: '/properties' },
     { name: 'Advisory', path: '/about' },
-    { name: 'The Ledger', path: '/ledger' },
     { name: 'Contact', path: '/contact' },
   ];
 
@@ -111,7 +110,7 @@ const Header = () => {
         
         {/* Corner Detail */}
         <div className="absolute bottom-12 left-8 md:left-24 text-[9px] font-black uppercase tracking-[0.5em] text-neutral-800">
-          Sovereign Estate / Institutional Grade
+          Mantee Estate 
         </div>
       </div>
     </>

@@ -90,7 +90,7 @@ const PropertyListings = ({ properties }) => {
           <div className="flex items-center gap-3 mb-6">
             <span className="h-px w-10 bg-neutral-900" />
             <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-neutral-400">
-              The Sovereign Collection
+              The  Collection
             </span>
           </div>
           <h1 className="text-5xl md:text-7xl font-semibold tracking-tight text-neutral-900 leading-none">

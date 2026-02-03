@@ -49,9 +49,7 @@ const PropertyCard = ({ property }) => {
               </div>
               {featured && (
                 <div className="bg-white/10 backdrop-blur-md border border-white/20 px-3 py-1 self-start">
-                  <span className="text-[8px] font-black uppercase tracking-[0.4em] text-white">
-                    Sovereign Asset
-                  </span>
+                 
                 </div>
               )}
             </div>

@@ -38,7 +38,7 @@ const FeaturedProperties = ({ properties }) => {
             <div className="lg:col-span-5 flex flex-col items-start lg:items-end">
               <p className="max-w-sm text-base md:text-lg text-neutral-500 font-light leading-relaxed lg:text-right mb-10">
                 A rigorous selection of architectural marvels, defined by their 
-                unrivaled location and sovereign design.
+                unrivaled location and design.
               </p>
               
               <Link

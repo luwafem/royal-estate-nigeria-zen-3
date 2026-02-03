@@ -24,12 +24,12 @@ const HeroSection = () => {
           <div className="flex items-center gap-4">
             <span className="h-[1px] w-12 bg-white/30" />
             <span className="text-[10px] font-black uppercase tracking-[0.5em] text-white/70">
-              Lagos — London — Dubai
+               —  — 
             </span>
           </div>
           <div className="text-right hidden md:block">
             <p className="text-[9px] font-black uppercase tracking-[0.4em] text-white/50 mb-1">Current Inventory</p>
-            <p className="text-xl font-light tracking-tighter">₦14.2B</p>
+            <p className="text-xl font-light tracking-tighter">--</p>
           </div>
         </div>
 
@@ -69,7 +69,7 @@ const HeroSection = () => {
 
         {/* Bottom Bar: Geographic Coordinates */}
         <div className="flex justify-between items-center border-t border-white/10 pt-8">
-            <span className="text-[9px] font-black uppercase tracking-[0.5em] text-white/30">©2026 Sovereign Estate</span>
+            <span className="text-[9px] font-black uppercase tracking-[0.5em] text-white/30">©2026 Mantee Estate</span>
             <span className="text-[9px] font-black uppercase tracking-[0.5em] text-white/30">6.4654° N, 3.4064° E</span>
         </div>
       </div>
